@@ -6,3 +6,10 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
+const nextConfi = {
+  images: {
+    domains: ["images.unsplash.com"],
+  },
+};
+
+module.exports = nextConfig;
